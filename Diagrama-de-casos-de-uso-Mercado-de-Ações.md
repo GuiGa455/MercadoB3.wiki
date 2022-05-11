@@ -19,3 +19,24 @@
 
 ## Cliente ## 
 * Visualiza e realiza a compra das ações pelo mercado da corretora 
+
+# Especificação | UC001 Colocar ações na bolsa de valores #
+## Identificação ## 
+> UC001 - Colocar ações na bolsa de valores
+## Atores ## 
+> Empresas
+## Pré-condição ## ## 
+> 1. 
+## Pós-condição ## 
+> 
+## Fluxo Principal ## 
+> 
+## Fluxos Secundário [FS002]## 
+> 
+## Inclusões ## 
+> 
+
+
+
+
+ 
