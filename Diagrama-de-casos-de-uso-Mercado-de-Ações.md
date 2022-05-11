@@ -13,4 +13,9 @@
 * Disponibiliza as ações para corretoras
 * Recebe e pode executar ordens de compra e venda
 * Gerencia o valor das ações no mercado
- 
+
+## Corretora ## 
+* Recebe as ações da bolsa de valores 
+
+## Cliente ## 
+* Visualiza e realiza a compra das ações pelo mercado da corretora 
