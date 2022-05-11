@@ -4,3 +4,13 @@
 
 # **Processos dos Atores** #  
 
+## Empresas ## 
+* Detentora das ações
+* Disponibiliza as ações para bolsa de valores
+
+## Bolsa de valores ## 
+* Recebe as ações da empresa
+* Disponibiliza as ações para corretoras
+* Recebe e pode executar ordens de compra e venda
+* Gerencia o valor das ações no mercado
+ 
