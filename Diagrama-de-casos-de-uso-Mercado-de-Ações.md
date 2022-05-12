@@ -39,7 +39,7 @@
 
 ***
 
-## Especificação | UC002 - Recebe as ações das empresas ## 
+# Especificação | UC002 - Recebe as ações das empresas #
 ## Identificação ## 
 > UC002 - Recebe as ações das empresas
 ## Função ## ##  
