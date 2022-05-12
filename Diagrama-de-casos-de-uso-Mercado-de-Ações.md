@@ -39,8 +39,7 @@
 
 ***
 
-> UC002 - Recebe as ações das empresas
-# Especificação | UC001 Colocar ações na bolsa de valores #
+## Especificação | UC002 - Recebe as ações das empresas ## 
 ## Identificação ## 
 > UC002 - Recebe as ações das empresas
 ## Função ## ##  
