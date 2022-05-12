@@ -37,4 +37,23 @@
 > 
 ## Inclusões ## 
 > 
+# Especificação | UC001 Colocar ações na bolsa de valores #
+## Identificação ## 
 
+***
+
+> UC001 - Colocar ações na bolsa de valores
+## Função ## ##  
+> 
+## Atores ## 
+> 
+## Pré-condição ## 
+> 
+## Pós-condição ## 
+> 
+## Fluxo Principal
+> 
+## Extensões ## 
+> 
+## Inclusões ## 
+> 
