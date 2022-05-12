@@ -42,7 +42,7 @@
 # Especificação | UC002 - Recebe as ações das empresas #
 ## Identificação ## 
 > UC002 - Recebe as ações das empresas
-## Função ## ##  
+## Função ##
 > Receber as ações das empresas
 ## Atores ## 
 > Bolsa de valores(B3)
