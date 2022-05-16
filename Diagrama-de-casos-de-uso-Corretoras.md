@@ -1,5 +1,5 @@
 # **Diagrama de casos de uso Corretoras** # 
-![](https://cdn.discordapp.com/attachments/885689965147746335/975901069085405254/unknown.png)
+![](https://cdn.discordapp.com/attachments/885689965147746335/975903746326425650/unknown.png)
 
 # **Processos dos Atores** #  
 
@@ -57,13 +57,34 @@
 ## Extensões ## 
 > Nenhuma
 ## Inclusões ## 
+> C001 Disponibiliza as ações para as corretoras
+***
+
+# Especificação | UC003 - Disponibiliza as ações para compra e venda dos clientes #
+## Identificação ## 
+> UC003 - Disponibiliza as ações para compra e venda dos clientes
+## Função ##
+> Disponibilizar as ações para compra e venda para os clientes
+## Atores ## 
+> Corretoras
+> Clientes
+> Bolsa de valores
+## Pré-condição ## 
+> Corretoras receberem as ações da bolsa de valores
+## Pós-condição ## 
+1. Ações ficam disponíveis no marketplace
+## Fluxo Principal
+1. Corretoras disponibilizam as ações para os clientes
+## Extensões ## 
 > Nenhuma
+## Inclusões ## 
+
 
 ***
 
-# Especificação | UC003 - Cria ordem de compra e venda #
+# Especificação | UC004 - Cria ordem de compra e venda #
 ## Identificação ## 
-> UC003 - Cria ordem de compra e venda
+> UC004 - Cria ordem de compra e venda
 ## Função ##
 > Criar ordem de compra e venda
 ## Atores ## 
@@ -78,10 +99,10 @@
 ## Fluxo Principal
 1. Cliente seleciona uma ação para ser comprada ou vendida
 2. Corretora gera e envia a ordem de compra e venda para bolsa de valores
-3. Bolsa de valores pode ou não executar a ordem
 ## Extensões ## 
 > Nenhuma
 ## Inclusões ## 
+> UC005 - Envia as ordens para bolsa de valores
 > UC006 - Compra e vende as ações 
 
 ***
