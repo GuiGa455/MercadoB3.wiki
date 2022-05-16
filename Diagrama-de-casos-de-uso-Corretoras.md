@@ -107,47 +107,59 @@
 
 ***
 
-# Especificação | UC004 - Recebe ordem de compra e venda #
+# Especificação | UC005 - Envia ordem de compra e venda #
 ## Identificação ## 
-> UC004 - Recebe ordem de compra e venda
+> UC004 - Envia ordem de compra e venda
 ## Função ##
-> Receber ordens de compra e venda
+> Enviar as ordens de compra e venda para bolsa de valores 
 ## Atores ## 
 > Bolsa de valores(B3)
 > Corretoras
-> Clientes
+
 ## Pré-condição ## 
-> Cliente criar uma ordem de compra e venda
-> Corretora enviar a ordem para bolsa
+> Cliente comprar ou vender uma ação 
 ## Pós-condição ## 
-1. Os clientes criam uma ordem de compra ou venda
-2. A corretora envia a ordem para bolsa de valores
-3. A bolsa de valores recebe a ordem
-4. A bolsa de valores executa ou não a ordem
+1. Criar a ordem de compra e venda
+2. Envia a ordem para bolsa de valores
 ## Fluxo Principal
-1. Cliente cria a ordem 
-2. Corretora recebe e envia a ordem para bolsa
-3. Bolsa recebe a ordem
-4. Bolsa pode executa ou não a ordem
+1. Envia a ordem para bolsa de valores
 ## Extensões ## 
 > Nenhuma
 ## Inclusões ## 
-> Nenhuma
+> UC004 Cria ordem de compra e venda
 
 ***
 
-# Especificação | UC005 - Executa ordem de compra e venda #
+# Especificação | UC006 - Compra e vende as ações pela corretora #
 ## Identificação ## 
-> UC005 - Executa ordem de compra e venda 
+> UC006 - Compra e vende as ações pela corretora
 ## Função ##
-> Executar ou não ordens de compra e venda
+> Compra e vender a ações 
 ## Atores ## 
-> Bolsa de valores(B3)
+> Clientes
 ## Pré-condição ## 
-> Receber uma ordem
+> Ter ações disponíveis no marketplaceda da corretora
 ## Pós-condição ## 
-1. Bolsa de valores recebe a ordem de compra e venda
-2. Bolsa de valores pode ou não executar a ordem de compra e venda
+1. Cliente compra ou vende uma ação
+2. Gera a ordem de compra e venda
+## Extensões ## 
+> Nenhuma
+## Inclusões ## 
+> UC004 - Cria ordem de compra e venda 
+
+***
+
+# Especificação | UC007 - Visualizar as ações da corretora #
+## Identificação ## 
+> UC007 - Visualizar as ações da corretora
+## Função ##
+> Visualizar as ações disponibilizadas pela corretora
+## Atores ## 
+> Clientes
+## Pré-condição ## 
+> Ter ações disponíveis no marketplaceda da corretora
+## Pós-condição ## 
+1. Cliente entra no marketplaceda para ver as ações disponíveis  
 ## Extensões ## 
 > Nenhuma
 ## Inclusões ## 
