@@ -1,4 +1,4 @@
-# **Diagrama de casos de uso Corretoras** # 
+# **Diagrama de casos de uso - Corretoras** # 
 ![](https://cdn.discordapp.com/attachments/885689965147746335/975903746326425650/unknown.png)
 
 # **Processos dos Atores** #  
