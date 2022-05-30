@@ -1,5 +1,5 @@
 # Diagrama de classes - Corretoras # 
-![](https://cdn.discordapp.com/attachments/885689965147746335/978737333325148180/Untitled_Diagram_5_1_1_1.jpg)
+![](https://cdn.discordapp.com/attachments/885689965147746335/980933978699755600/Untitled_Diagram_5_1_1_1_2_1-Page-1_1.jpg)
 
 ***
 
