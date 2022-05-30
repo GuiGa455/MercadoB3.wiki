@@ -1,5 +1,5 @@
 # Diagrama de classes - Corretoras # 
-![](https://cdn.discordapp.com/attachments/885689965147746335/980933978699755600/Untitled_Diagram_5_1_1_1_2_1-Page-1_1.jpg)
+![](https://cdn.discordapp.com/attachments/885689965147746335/980942718643613757/Untitled_Diagram_5_1_1_1_2_1-Page-1.jpg)
 
 ***
 
@@ -19,4 +19,4 @@
 > Classe dos clientes que vão comprar as ações pelo mercado das corretoras, criando as ordens de compra e venda
 
 ## Classe Ordem de compra e venda ##
-> Classe onde ficara as ordens de compra e venda que os clientes comprarem, onde sera enviado para as corretoras e a bolsa de valores, onde será executada.
+> Classe onde ficara as ordens de compra e venda que os clientes comprarem, onde será enviado para as corretoras e a bolsa de valores, onde será executada e gerara a posição da ordem que será enviada para o cliente.
