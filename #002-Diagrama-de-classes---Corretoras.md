@@ -13,7 +13,7 @@
 > Classe onde as ações vão ser centralizada e as ordens de compra e venda vão ser executadas. 
 
 ## Classe Corretoras ##
-> Classe onde as ações vão ser expostas para a compra dos clientes e enviara a ordem de compra e venda para a bolsa
+> Classe onde as ações vão ser expostas para a compra dos clientes e enviara a ordem de compra e venda para a bolsa e a posição da ordem para o cliente.
 
 ## Classe Cliente ##
 > Classe dos clientes que vão comprar as ações pelo mercado das corretoras, criando as ordens de compra e venda
