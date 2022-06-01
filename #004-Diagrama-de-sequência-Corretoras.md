@@ -10,6 +10,12 @@
 
 ### Diagrama de sequência | UC004 - Cria ordem de compra e venda e UC005 - Envia ordem de compra e venda ###
 
-Obs.: Diagrama de sequência desnecessário, o diagrama de sequência UC006 já atendia o projeto.
+Obs.: Detalhamento do diagrama de sequência UC006.
 
 ![](https://cdn.discordapp.com/attachments/891495312785559589/981344045513199667/Diagrama_3.drawio.png)
+
+### Diagrama de sequência | UC001 Disponibiliza as ações para as corretoras, UC002 - Recebe as ações da bolsa de valores e UC003 - Disponibiliza as ações para compra e venda dos clientes ###
+
+Obs.: Detalhamento do diagrama de sequência UC007.
+
+![](https://cdn.discordapp.com/attachments/891495312785559589/981352130625564702/Diagrama_4.drawio.png)
