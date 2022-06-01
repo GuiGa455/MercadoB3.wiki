@@ -18,4 +18,4 @@ Obs.: Detalhamento do diagrama de sequência UC006.
 
 Obs.: Detalhamento do diagrama de sequência UC007.
 
-![](https://cdn.discordapp.com/attachments/891495312785559589/981352130625564702/Diagrama_4.drawio.png)
+![](https://cdn.discordapp.com/attachments/891495312785559589/981692387745218620/Diagrama_4.drawio_1.png)
