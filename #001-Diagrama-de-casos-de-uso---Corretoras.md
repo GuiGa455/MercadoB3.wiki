@@ -1,5 +1,5 @@
 # **Diagrama de casos de uso - Corretoras** # 
-![](https://cdn.discordapp.com/attachments/885689965147746335/975903746326425650/unknown.png)
+![](https://cdn.discordapp.com/attachments/882023342004133919/981671414228738088/Caso_uso_corretora.drawio.png)
 
 # **Processos dos Atores** #  
 
