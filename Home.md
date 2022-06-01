@@ -1,6 +1,4 @@
-# Projeto 2
-
-## Integrantes
+# Integrantes
 
 > Nome: Guilherme C Lago 
 
