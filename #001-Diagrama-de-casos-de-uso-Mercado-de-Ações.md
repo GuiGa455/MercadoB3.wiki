@@ -1,4 +1,4 @@
-# **Diagrama de casos de uso Mercado de Ações** # 
+# **Diagrama de casos de uso bolsa de valores** # 
 
 ![](https://cdn.discordapp.com/attachments/885689965147746335/974652564001943582/unknown.png)
 
