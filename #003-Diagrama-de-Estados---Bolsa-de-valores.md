@@ -1,4 +1,4 @@
-# Diagrama de Estados mercado de ações #
+# Diagrama de Estados  Bolsa de valores #
 
 ## Diagrama de Estados classes empresas e ações ## 
 ![](https://cdn.discordapp.com/attachments/885689965147746335/979161782222454784/Untitled_Diagram_5_1_1_1_2-Empresa_e_acoes.jpg)
